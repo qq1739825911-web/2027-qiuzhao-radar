@@ -2,31 +2,9 @@
   "run_date": "2026-12-04",
   "collector_version": "5.21",
   "enabled_sources": 23,
-  "collected_sources": 23,
-  "run_scope": "all_enabled_sources",
+  "collected_sources": 1,
+  "run_scope": "source_subset",
   "run_scope_source_ids": [
-    "51job",
-    "alibaba",
-    "baidu",
-    "boc",
-    "boss",
-    "bytedance",
-    "ccb",
-    "cib",
-    "citic",
-    "cmb",
-    "huawei",
-    "icbc",
-    "iguopin",
-    "meituan",
-    "nio",
-    "nowcoder",
-    "pdd",
-    "psbc",
-    "qiuzhaowang",
-    "tencent",
-    "xiaomi",
-    "xiaopeng",
     "yingjiesheng"
   ],
   "pagination_state": {
@@ -61,7 +39,7 @@
       },
       "yingjiesheng": {
         "known_public_list_urls": 3000,
-        "next_offset": 38426,
+        "next_offset": 38626,
         "batch_size": 200
       },
       "51job": {
@@ -81,10 +59,10 @@
       }
     }
   },
-  "records_found": 503,
-  "records_found_this_run": 503,
-  "active_candidates": 9,
-  "pending_review": 494,
+  "records_found": 1,
+  "records_found_this_run": 1,
+  "active_candidates": 0,
+  "pending_review": 1,
   "results": [
     {
       "id": "boss",
@@ -3013,30 +2991,30 @@
       "records_found": 1,
       "active_candidates": 0,
       "pending_review": 1,
-      "pages_attempted": 601,
-      "pages_failed": 1,
-      "html_bytes": 15674722,
-      "links_seen": 57273,
-      "listing_url_candidates": 2919,
-      "listing_urls_visited": 341,
+      "pages_attempted": 607,
+      "pages_failed": 7,
+      "html_bytes": 15777393,
+      "links_seen": 65503,
+      "listing_url_candidates": 2624,
+      "listing_urls_visited": 342,
       "listing_pool_size": 3000,
       "stale_cycle_urls_pruned": 0,
-      "listing_cursor_next": 38426,
+      "listing_cursor_next": 38626,
       "listing_rotation_groups": {
+        "yjs-subject-city": 63,
         "yjs-role-city": 63,
-        "yjs-major-city": 62,
-        "yjs-subject-city": 62,
-        "yjs-search": 13
+        "yjs-major-city": 63,
+        "yjs-search": 11
       },
-      "tables_seen": 17151,
-      "embedded_json_blocks": 797,
+      "tables_seen": 17293,
+      "embedded_json_blocks": 914,
       "role_like_links": 0,
-      "discovery_pages_queued": 734,
+      "discovery_pages_queued": 762,
       "listing_pages_queued": 230,
-      "direct_detail_pages_visited": 255,
+      "direct_detail_pages_visited": 233,
       "direct_detail_links_queued": 0,
       "direct_detail_links_skipped_access_limit": 0,
-      "direct_detail_requests_attempted": 255,
+      "direct_detail_requests_attempted": 233,
       "direct_detail_title_candidates": 0,
       "direct_detail_title_rejected": 0,
       "direct_detail_score_gate_recovered": 0,
@@ -3054,22 +3032,22 @@
         {
           "url_path": "/jobdetail/170935981",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڼg \b\u0016'#)*Y-:*㙶q\"Z /9O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019L\u0016\u0005\u0011LV5M\\\u0006h\u0019 [ AE\"\u001ac\u0000 7@wx^],\u0016/u'u\u000f[vFa QzC4\u0018t;(@\u000eY\u0002[}\u0014d%&\u001aH_ M(\u00158\u0003(}>\u000eχˍ\"LR:Kξroy711\u0013e>>p\u0019{:~\b\u0010-T\u001am'syaC>~{&rtRn\u001b_ MǬ~>DK/u/ \u0001|{+8Q\u0004ҿrzn\u0014Q\u000fl\u00135\u0002d\u000f\bPwsK}6cGϟ_ïPeT\u0003\u0000 &{H\u0011 o h-HyG\u0006f~Yaӟ'\u0019\u0004^\u0010>o\u000eδ < > \u0001֏oy \u000e?\"4\"uLKJh\u00152\u000e wK&\u0004 R\u0004\u0013X1|c}\u0015,7(> `/\u0000^\u000exa}XtXɔ < 5Su\u000ezg\u0006\u0017c\\ȿ < Д\u001az Hǧ\u00133 &B1,N\u001a\u0007(\u0014˪{ޟ\b\u0000pY03\u0006JZtwb9\u000ez*\\2Mo\u0017(d&F]id(^aI%F\u0006h nx\u000e:Q\u001b[0h\u0015x\u0007\u0005cv8Ց6Hn\u0019A[T.\u001aUyV\u0016˅ %:6@ m(= F9E\u0012\u0011g\u0006ֽYwS\"NÊG5uk < \u001aCIhx \u0019n\\\u0019#L' &בV h\bɖ7E jht\u0006aUg_W ]on@QÁf\"W\\b < ->zyQ.\bwbf\\i`\u0019Ǩx pz\u0010@.A24\u0004 zqȨ1"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڼ'' \b-8. *o)ʰˊ\"\b-ri[O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dU9\u0006h\u0019 [ AE\"\u001ac\u0000 7@wx^],\u0016/u'u\u000f[vFa QzC4\u0018t;(@\u000eY\u0002[}\u0014d%&\u001aH_ M(\u00158\u0003(}>\u000eχˍ\"LR:Kξroy711\u0013e>>p\u0019{:~\b\u0010-T\u001am'syaC>~{&rtRn\u001b_ MǬ~>DK/u/ \u0001|{+8Q\u0004ҿrzn\u0014Q\u000fl\u00135\u0002d\u000f\bPwsK}6cGϟ_ïPeT\u0003\u0000 &{H\u0011 o h-HyG\u0006f~Yaӟ'\u0019\u0004^\u0010>o\u000eδ < > \u0001֏oy \u000e?\"4\"uLKJh\u00152\u000e wK&\u0004 R\u0004\u0013X1|c}\u0015,7(> `/\u0000^\u000exa}XtXɔ ѩW:O~Q\u0007{3 1._\u0006]hJ =\u000eS\u0019\u0006Fv\u0018\u0016'\u0003\u0014 e=P\u0004R{RR,N\u0019\u0003%]; \u0007=\u0015.7 zh2R\u0013Js2fytl$DJ\u0012#H\u0003}RY < \u0007n q⨍-e CW1;H\\T$7Wی-*Jx < [+ Za\u0012 asA\\\u0014pF3lbެ;)da#ך5 J$4 < |̈́gl7rXB\u0011FE\u0013[v`[+hvN@4\u0004AFd˛\u000454qmx0w3+\u0006ˮ77pcS+V[]s1Pl =Ҽ(\u0017F;l3.4cT ~\u001b,{޼ W\u001553͏\\o\u0017常"
         },
         {
           "url_path": "/jobdetail/173508261",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڼg \"ó̺, 02I p\u000e+ #e*O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ V5M\\\u0006h\u0019 [ AE\"\u001ac\u0000 7@wx^],\u0016/u'u\u000f[vFa QzC4\u0018t;(@\u000eY\u0002[}\u0014d%&\u001aH_ M(\u00158\u0003(}>\u000eχˍ\"LR:Kξroy711\u0013e>>p\u0019{:~\b\u0010-T\u001am'syaC>~{&rtRn\u001b_ MǬ~>DK/u/ \u0001|{+8Q\u0004ҿrzn\u0014Q\u000fl\u00135\u0002d\u000f\bPwsK}6cGϟ_ïPeT\u0003\u0000 &{H\u0011 o h-HyG\u0006f~Yaӟ'\u0019\u0004^\u0010>o\u000eδ < > \u0001֏oy \u000e?\"4\"uLKJh\u00152\u000e wK&\u0004 R\u0004\u0013X1|c}\u0015,7(> `/\u0000^\u000exa}XtXɔ < 5Su\u000ezg\u0006\u0017c\\ȿ < Д\u001az Hǧ\u00133 &B1,N\u001a\u0007(\u0014˪{ޟ\b\u0000pY03\u0006JZtwb9\u000ez*\\2Mo\u0017(d&F]id(^aI%F\u0006h nx\u000e:Q\u001b[0h\u0015x\u0007\u0005cv8Ց6Hn\u0019A[T.\u001aUyV\u0016˅ %:6@ m(= F9E\u0012\u0011g\u0006ֽYwS\"NÊG5uk < \u001aCIhx \u0019n\\\u0019#L' &בV h\bɖ7E jht\u0006aUg_W ]on@QÁf\"W\\b < ->zyQ.\bwbf\\i`\u0019Ǩx pz\u0010@.A24\u0004 zqȨ1kf"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڼ'jIj j٦:`9\bk* +r*ʼiʒ)qO > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{E\u0000Q\u0004Ny:x\u0019\\ q!4BSjq O04r ư8i P.y\"ڛ\u0002eq\u0018(i ݉8p4^TCP\u001au\u00146ˣc{%!R.\u0018A\u001a-9px+\u0017Gml,U\u0018⽺ \u0014TGڤ\"\u0012f\u0004mQTkTZYV.\u0017 3 \u0003}7D\u0006 ` '\u001b \u00175JD!g\u001b\u0017[fݑ\u000eO$; + ԭPj %n& Bp\u0002\u0004!\u00108&t'P:!Xњ15l Bۂ).O4 s \u001abP1vBځ+\u000f*]Q *TnMA@l1~0\u001a\\e]T ӏ\u00051\u0012Z\u0004#rU{\u0004p:hd `\u0016(w1gl~zp7,ťDAiQ"
         },
         {
-          "url_path": "/job-008-150-836.html",
+          "url_path": "/job-008-151-838.html",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003| ڸ_=w\u001a\u00062x_a3f\u0016\u0003}`c,|L7479I#RԢT \u0007|0#t #wQ < ?\u000f\u0017t7/׏>،>ќ?6Jɚ-،+\b`Zʜ(,ˢjr\u0012/쇏>\u0007don,/N` .aquM?6`/h \u0007157//N \u0013طBUt,I4-umF\u0004Y\u0004&\u0005UMg%\u0001*{;Z?>,퇹{_HF\u0018m?\u0000s W|\u0017KIÖ}ݺQmn}C\u00107\u0006!\u000e C\u0007,\u0001>_ne\u0012~~e F_ M(\u00158\u0003\b}>\u000eχˍ\"LR:Kξroy711\u0013e>>p\u0019{:~\b\u0010-T\u001am'syaC>~{&rtRn\u001b_ MǬ~>DK/u?8_?\u0002\u0004 wVpr \u0018(r\u0001Gy?M x=#@q]/>ǏY3 =b\u000fBӁ \u0000n0C:`\u0006y_@k'D;\u0002L6H6{ς ;/0p;\u0005Q i`LC@3 }w;?,L߿_\u0019` 0G_oI Bځz)؄`C`\u0002 8旙}8喰~s\u0013 \u0005*+\u0001\u0013O,,\u000f\u0016\u0006+'&XtU\u0013_^\u0002q A}\u0017RC\u0003}b](6I\u0000BwYu3\u0014޼\u0014\u0014.\u0013f@IkpN,AOKMt\u0002 ԄҨ+ Y +, Rv\b@ mm\u0016ρ[{\\8jc f\u0019\u0010`\u000e:\u0012&\u0015͕6#hʥ\u0012^*\u0002rVሎ0wC9hp۠x. vpBQpQD3lbެ;)\u0019NÊG5uk < \u001aCIhx \u0019n\\\u0019#L' &בV h\b\u0003Q\u001b -o\u0012 ѫΰ\u0018,܀\u0003ÍNERXnux[VC}H\\\u0018\u00112 2Q < eG !8]\u0010\u00108&t'P:!Xњ15l Bۂ).O4 s \u001a"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڼ')\b \u0002/ +y&+ɖy2O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL zD\u0017u;3@ BiP߅@:>ea0il\u0017aq8@]V E 7/\u0005(ℙ1P\u001aܥ\u0013qSiz\u0013]@6J{='C)lG KB],14G[(us W.؂YF0{u?(\u0018éĵIErs%\bڢrרʳ\\.\u0015f(ѱ\u0019\u0006n < \u0007 n\u001b\u0014E\u0019N\b7\u0019.j8C6H/ͺ# \u0012Iv\u001aV \u0011\u0004ڗ////_\u0014 {\u0019c>Q* +(u\u000fZ\u000e$J < \u000f lN*Ξ8\u001a-}R^_+ʧ',R\u0006~8^3̙ \u0016di\u000f_*$q^q\u0016GO_ !\u0019[׹\u001bdېE < \u0014P 㯃x=S\u0016:'U9A>lSI\u0013d "
         },
         {
-          "url_path": "/job-008-150-812.html",
+          "url_path": "/job-008-152-149.html",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڼg \"Ȃ (gKg,قd[%qȩJO > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000fMFjBiԕzNR,\u0015H)Xb\u0004iP6=\\ \u0005Va~P0fS kJx\u0011ER Qgke\u0001[\\X+Pc3 \u0010y\u000e\u001a6(3\u0010n3\\(\u0011qm^lݛuG: < %4xZSC1l^. KU1¨tqk\u000ey lk\u0005m\u0010Ή\u0011 hlyS&N o\u0010^uu`\u0006\u0014u= \u0018nlv*zuk.ݲ\u001aG\u0017p'mE\u0006qqn_\u000eWخ/;\b D\u0012(CCН@\u0017\u001acFkPXV m J < s\u0015{"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڼ'y*)2 ê Ǫ(gZ < +O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL zD\u0017u;3@ BiP߅@:>ea0il\u0017aq8@]V E 7/\u0005(ℙ1P\u001aܥ\u0013qSiz\u0013]@6J{='C)lG KB],14G[(us W.؂YF0{u?(\u0018éĵIErs%\bڢrרʳ\\.\u0015f(ѱ\u0019\u0006n < \u0007 n\u001b\u0014E\u0019N\b7\u0019.j8C6H/ͺ# \u0012Iv\u001aV \u0011\u0004ڗ////_\u0014 {\u0019c>Q* +(u\u000fZ\u000e$J < \u000f T8,Q;+jt%T{I0f\u0005WkEѦ \u0010Ke&0B BHtЋk}!9>\u000e+b`1Y FMͫ\u000e\u0007 }vrbN(hb`\u001a\u0018&rnH} F"
         }
       ],
       "browser_render_attempts": 0,
@@ -3084,19 +3062,19 @@
       "direct_detail_role_records": 0,
       "announcement_records": 1,
       "portal_entries": 0,
-      "sample_title": "ƸϢ|ѧְ|ҹ_Ӧְ",
+      "sample_title": "ڽʦƸϢ|ѧְ|ҹ_Ӧְ",
       "role_title_samples": [],
       "role_field_samples": [],
       "link_samples": [],
-      "last_error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+      "last_error": "TimeoutError: timed out",
       "parser_modes": [
         "links",
         "tables",
         "embedded_json"
       ],
       "source_status": "announcement_only",
-      "last_run_at": "2026-12-04T08:08:33+00:00",
-      "run_scope": "all_enabled_sources"
+      "last_run_at": "2026-12-04T08:44:01+00:00",
+      "run_scope": "source_subset"
     },
     {
       "id": "cmb",
@@ -3910,8 +3888,8 @@
   "published_total_jobs": 11589,
   "published_priority_candidates": 11,
   "published_pending_review": 11578,
-  "records_added_this_run": 186,
-  "records_updated_this_run": 301,
+  "records_added_this_run": 0,
+  "records_updated_this_run": 1,
   "quality_gate_version": "2.3",
   "source_quality_filters": {
     "aggregator_non_detail_or_non_role_records_removed": 0,
@@ -3955,6 +3933,6 @@
     "title_prefix_before": 0,
     "title_prefix_remaining": 0
   },
-  "quality_checked_at": "2026-12-04T08:34:52+00:00",
+  "quality_checked_at": "2026-12-04T09:16:33+00:00",
   "review_bucket_note": "可优先核验仅表示岗位详情链接近期可访问、职位名和2027届证据满足规则；不代表雇主确认仍在招聘。"
 }
