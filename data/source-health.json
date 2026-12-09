@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-08T11:10:23+00:00",
+  "checked_at": "2026-12-09T11:52:58+00:00",
   "enabled_sources": 23,
-  "reachable": 19,
-  "warnings": 4,
+  "reachable": 20,
+  "warnings": 3,
   "results": [
     {
       "id": "boss",
@@ -99,8 +99,8 @@
       "id": "yingjiesheng",
       "name": "应届生求职网",
       "url": "https://www.yingjiesheng.com/",
-      "status": "unavailable",
-      "detail": "<urlopen error [Errno 104] Connection reset by peer>"
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "id": "cmb",
