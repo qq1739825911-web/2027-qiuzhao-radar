@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-29T07:35:05+00:00",
+  "checked_at": "2026-12-30T07:03:03+00:00",
   "enabled_sources": 23,
-  "reachable": 19,
-  "warnings": 4,
+  "reachable": 20,
+  "warnings": 3,
   "results": [
     {
       "id": "boss",
@@ -15,8 +15,8 @@
       "id": "citic",
       "name": "中信银行",
       "url": "https://job.citicbank.com/",
-      "status": "restricted",
-      "http_status": 403
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "id": "icbc",
