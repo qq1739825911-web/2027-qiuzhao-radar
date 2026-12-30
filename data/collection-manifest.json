@@ -2,9 +2,31 @@
   "run_date": "2026-12-30",
   "collector_version": "5.21",
   "enabled_sources": 23,
-  "collected_sources": 1,
-  "run_scope": "source_subset",
+  "collected_sources": 23,
+  "run_scope": "all_enabled_sources",
   "run_scope_source_ids": [
+    "51job",
+    "alibaba",
+    "baidu",
+    "boc",
+    "boss",
+    "bytedance",
+    "ccb",
+    "cib",
+    "citic",
+    "cmb",
+    "huawei",
+    "icbc",
+    "iguopin",
+    "meituan",
+    "nio",
+    "nowcoder",
+    "pdd",
+    "psbc",
+    "qiuzhaowang",
+    "tencent",
+    "xiaomi",
+    "xiaopeng",
     "yingjiesheng"
   ],
   "pagination_state": {
@@ -19,72 +41,72 @@
       8,
       9,
       10,
-      171,
-      172,
-      173,
-      174,
-      175,
-      176,
-      177,
-      178,
-      179,
-      180
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190
     ],
-    "qiuzhaowang_next_page": 181,
+    "qiuzhaowang_next_page": 191,
     "source_listing_rotation": {
       "nowcoder": {
         "known_public_list_urls": 11,
-        "next_offset": 1301,
+        "next_offset": 1312,
         "batch_size": 15
       },
       "yingjiesheng": {
         "known_public_list_urls": 3000,
-        "next_offset": 49826,
+        "next_offset": 50026,
         "batch_size": 200
       },
       "51job": {
         "known_public_list_urls": 320,
-        "next_offset": 2682,
+        "next_offset": 2706,
         "batch_size": 24
       },
       "iguopin": {
         "known_public_list_urls": 5,
-        "next_offset": 582,
+        "next_offset": 587,
         "batch_size": 20
       },
       "boss": {
         "known_public_list_urls": 12,
-        "next_offset": 1231,
+        "next_offset": 1243,
         "batch_size": 24
       }
     }
   },
-  "records_found": 1,
-  "records_found_this_run": 1,
-  "active_candidates": 0,
-  "pending_review": 1,
+  "records_found": 337,
+  "records_found_this_run": 337,
+  "active_candidates": 11,
+  "pending_review": 326,
   "results": [
     {
       "id": "boss",
       "company": "BOSS直聘",
       "pages_visited": 14,
-      "records_found": 65,
+      "records_found": 67,
       "active_candidates": 0,
-      "pending_review": 65,
+      "pending_review": 67,
       "pages_attempted": 14,
       "pages_failed": 0,
-      "html_bytes": 4637479,
-      "links_seen": 3480,
+      "html_bytes": 4634132,
+      "links_seen": 3462,
       "listing_url_candidates": 0,
       "listing_urls_visited": 14,
       "listing_pool_size": 12,
       "stale_cycle_urls_pruned": 0,
-      "listing_cursor_next": 1231,
+      "listing_cursor_next": 1243,
       "listing_rotation_groups": {
         "www.zhipin.com/xiaoyuan": 9,
         "www.zhipin.com/school": 3
       },
-      "tables_seen": 8,
+      "tables_seen": 0,
       "embedded_json_blocks": 104,
       "role_like_links": 0,
       "discovery_pages_queued": 0,
@@ -110,8 +132,8 @@
       "browser_render_attempts": 1,
       "browser_render_successes": 1,
       "browser_render_blocked": 0,
-      "browser_rendered_body_chars": 2568,
-      "browser_rendered_links": 368,
+      "browser_rendered_body_chars": 2525,
+      "browser_rendered_links": 359,
       "browser_render_samples": [
         {
           "requested_url": "https://www.zhipin.com/school",
@@ -119,18 +141,18 @@
           "final_url": "https://www.zhipin.com/school",
           "title": "2026校园招聘_应届生校园招聘信息-BOSS直聘",
           "http_status": 200,
-          "body_chars": 2568,
-          "link_count": 368,
-          "body_preview": "全国[切换]\n\n首页\n \n职位\n \n公司\n \n校园\n  \n海归\n \nAPP\n \n海外\n \n无障碍专区\n我要招聘 我要找工作 登录/注册\n校招\n实习\n社招\n兼职\n职位类型\n搜索\n按专业筛选\n按职类筛选\n农学\n医学\n教育学\n文学\n艺术学\n工学\n法学\n历史学\n哲学\n理学\n经济学\n管理学\n\n\n\n\n\t\n\t\n\n\n\t\n\t\n\n\n\t\n瞰荐\n了解企业服务\n京督学府2027届校园招聘\n100个职位\n北京\n潍柴集团2027全球校园招聘\n41个职位\n潍坊、烟台、青岛\n申微智创2027届校园招聘\n17个职位\n上海\n康比特2027届校园招聘\n13个职位\n北京、廊坊\n北京握奇数据2027年度校园招聘\n4个职位\n北京\n热门校招\n综合\n管培生\n教师\n银行\n国企\n外企\n硬件工程师\n北京\n在校/应届\n本科\n华为\n计算机软件\n不需要",
+          "body_chars": 2525,
+          "link_count": 359,
+          "body_preview": "全国[切换]\n\n首页\n \n职位\n \n公司\n \n校园\n  \n海归\n \nAPP\n \n海外\n \n无障碍专区\n我要招聘 我要找工作 登录/注册\n校招\n实习\n社招\n兼职\n职位类型\n搜索\n按专业筛选\n按职类筛选\n农学\n医学\n教育学\n文学\n艺术学\n工学\n法学\n历史学\n哲学\n理学\n经济学\n管理学\n瞰荐\n了解企业服务\n京督学府2027届校园招聘\n100个职位\n北京\n潍柴集团2027全球校园招聘\n41个职位\n潍坊、烟台、青岛\n申微智创2027届校园招聘\n17个职位\n上海\n康比特2027届校园招聘\n13个职位\n北京、廊坊\n北京握奇数据2027年度校园招聘\n4个职位\n北京\n热门校招\n综合\n管培生\n教师\n银行\n国企\n外企\n硬件工程师\n北京\n在校/应届\n本科\n华为\n计算机软件\n不需要融资\n游戏AI产品经理(北京）-20",
           "access_limited": false,
           "error": ""
         }
       ],
-      "role_records": 65,
+      "role_records": 66,
       "public_list_leads": 0,
-      "public_card_leads": 65,
+      "public_card_leads": 66,
       "direct_detail_role_records": 0,
-      "announcement_records": 0,
+      "announcement_records": 1,
       "portal_entries": 0,
       "sample_title": "2026校园招聘_应届生校园招聘信息-BOSS直聘",
       "role_title_samples": [
@@ -139,9 +161,9 @@
         "嵌入式软件开发工程师",
         "Agent应用算法",
         "产品经理 (校招通道+转正机会)",
+        "移动端开发工程师",
         "Java开发工程师",
-        "软件开发工程师",
-        "基础架构工程师"
+        "软件开发工程师"
       ],
       "role_field_samples": [
         {
@@ -174,7 +196,7 @@
         },
         {
           "title": "嵌入式软件开发工程师",
-          "company": "好未来",
+          "company": "华为",
           "city": "全国",
           "salary": "",
           "degree": "硕士",
@@ -188,7 +210,7 @@
         },
         {
           "title": "Agent应用算法",
-          "company": "异乡好居",
+          "company": "好未来",
           "city": "全国",
           "salary": "",
           "degree": "本科",
@@ -266,13 +288,6 @@
           "direct_detail": true
         },
         {
-          "text": "校招-iOS开发工程师 北京 在校/应届 本科",
-          "url": "https://www.zhipin.com/job_detail/0f619cea20b9e5890nN53N6_FlBQ.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
           "text": "搜索推荐算法工程师 北京 朝阳区 望京 经验不限 硕士",
           "url": "https://www.zhipin.com/job_detail/0f62f30271b3f007031629-7FlVY.html",
           "same_site": true,
@@ -296,6 +311,20 @@
         {
           "text": "Golang语言高级开发工程师（在线教室方向） 北京 朝阳区 朝阳公园 经验不限 本科",
           "url": "https://www.zhipin.com/job_detail/1936184cbabd7dbb0nd53tS-FVNQ.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
+          "text": "大模型算法工程师 北京 在校/应届 硕士 机器翻译 分布式训练",
+          "url": "https://www.zhipin.com/job_detail/1a95f781d8f55ec703dy2tu4FVdQ.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
+          "text": "AI 研发实习生（智能体应用方向） 250-450元/天 北京 在校/应届 本科",
+          "url": "https://www.zhipin.com/job_detail/1f4d436cb7ed0d180nN_3dq1E1dV.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -336,13 +365,6 @@
           "direct_detail": true
         },
         {
-          "text": "【实习】产品经理-广告策略-BJ 290-300元/天 北京 在校/应届 本科",
-          "url": "https://www.zhipin.com/job_detail/2a092998b72ffde80nN53928EVRQ.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
           "text": "26校招-NLP算法工程师 (MJ043769) 北京 在校/应届 硕士",
           "url": "https://www.zhipin.com/job_detail/2aa6b61f85fa1f6303N52tW4FVtW.html",
           "same_site": true,
@@ -357,8 +379,22 @@
           "direct_detail": true
         },
         {
+          "text": "移动端开发工程师 北京 在校/应届 本科",
+          "url": "https://www.zhipin.com/job_detail/30146151747655ad0nVz3dS4EFVQ.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
           "text": "26校招-语音算法工程师 (MJ043770) 北京 在校/应届 硕士",
           "url": "https://www.zhipin.com/job_detail/3152fb3f2491e7c803N52tW4GFpU.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
+          "text": "新媒体运营 北京 经验不限 学历不限 矩阵营销 抖音运营",
+          "url": "https://www.zhipin.com/job_detail/33198f69ea3269ed0nF529S8FFBY.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -385,13 +421,6 @@
           "direct_detail": true
         },
         {
-          "text": "甲骨文系统顾问 北京 5-10年 学历不限 软件实施经验 甲骨文系统",
-          "url": "https://www.zhipin.com/job_detail/3a1f7f4cb9238db50nJz3t2-FVJV.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
           "text": "服装设计作品集导师 北京 经验不限 本科 服装生产过程管理 男装",
           "url": "https://www.zhipin.com/job_detail/3b9be5116031d1481Hx83N--EVNW.html",
           "same_site": true,
@@ -406,6 +435,13 @@
           "direct_detail": true
         },
         {
+          "text": "3D场景实习生 150-200元/天 北京 在校/应届 本科",
+          "url": "https://www.zhipin.com/job_detail/426f9c9a612d2e5403d_2t68EFBQ.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
           "text": "智能信号检测与识别算法工程师/助理研究员 北京 1年以内 硕士 语音/图像识别 Python",
           "url": "https://www.zhipin.com/job_detail/44b31997fbc5b4ef1Xx929W7EFVS.html",
           "same_site": true,
@@ -413,7 +449,7 @@
           "direct_detail": true
         },
         {
-          "text": "游戏AI产品经理(北京）-2027校招 在线 北京 在校/应届 硕士 校招",
+          "text": "游戏AI产品经理(北京）-2027校招 北京 在校/应届 硕士 校招",
           "url": "https://www.zhipin.com/job_detail/489b91040d90f0290nJy2927GVNQ.html",
           "same_site": true,
           "allowed": true,
@@ -448,15 +484,15 @@
           "direct_detail": true
         },
         {
-          "text": "推荐大模型算法实习生（OneRec） 350-450元/天 北京 在校/应届 硕士",
-          "url": "https://www.zhipin.com/job_detail/538932ffe4f74fcd0nx52tS5EFBV.html",
+          "text": "招商银行外出审核岗（六险一金-可转编） 北京 1年以内 本科 审核标准优化 不接受居家办公",
+          "url": "https://www.zhipin.com/job_detail/561ef13dd25260450nB909q0EFdQ.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
         },
         {
-          "text": "招商银行外出审核岗（六险一金-可转编） 北京 1年以内 本科 审核标准优化 不接受居家办公",
-          "url": "https://www.zhipin.com/job_detail/561ef13dd25260450nB909q0EFdQ.html",
+          "text": "实习-软件交付经理（北京大客户BU2027届） 150-180元/天 北京 在校/应届 本科",
+          "url": "https://www.zhipin.com/job_detail/5832b97feefb1cc80nF429q7FFtW.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -471,6 +507,13 @@
         {
           "text": "数据科学家-广告增长与因果推断 北京 1年以内 本科",
           "url": "https://www.zhipin.com/job_detail/5c47eb01b5b4a2e20nF43dm6E1VZ.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
+          "text": "试衣助理 北京 经验不限 本科 服装",
+          "url": "https://www.zhipin.com/job_detail/60e39885a86d31641HF72d60EFtT.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -497,8 +540,8 @@
           "direct_detail": true
         },
         {
-          "text": "西语运营-TopTop-兼职 北京 1-3年 本科 接受居家办公 接受无内容运营经验",
-          "url": "https://www.zhipin.com/job_detail/6a8daa13a19c734b0nJ_09-7FVFX.html",
+          "text": "人因工程实习生（北京） 200-250元/天 北京 在校/应届 本科",
+          "url": "https://www.zhipin.com/job_detail/6b803086291095480nx52tS9FFJS.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -506,20 +549,6 @@
         {
           "text": "营销权益算法 北京 朝阳区 望京 经验不限 硕士",
           "url": "https://www.zhipin.com/job_detail/6c60d2624dc7c9a103xy29i8EFpW.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "大模型算法实习生 500-700元/天 北京 在校/应届 硕士",
-          "url": "https://www.zhipin.com/job_detail/6cb6f04f792d60fd0nx-39y5EFNQ.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "Meitu Campus Ambassador-Product Track 北京 经验不限 本科",
-          "url": "https://www.zhipin.com/job_detail/7329419bb5e3b0d40nB43dm6F1FU.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -562,6 +591,13 @@
         {
           "text": "机器人模型产品经理实习生 200-300元/天 北京 在校/应届 本科",
           "url": "https://www.zhipin.com/job_detail/8c94201b34400e180nJ_3dm5E1VT.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
+          "text": "搜索算法工程师 北京 1年以内 硕士 搜索/信息检索算法经验 Java",
+          "url": "https://www.zhipin.com/job_detail/8ffdbcf4a0645cc103d939u8FFVQ.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -623,20 +659,6 @@
           "direct_detail": true
         },
         {
-          "text": "出海代投商务(可居家Homebase) 1-3年 大专 海外代投开户 商务谈判能力 其他海外线上广告 起点互动",
-          "url": "https://www.zhipin.com/job_detail/ab763e5531ad78470nd829u8FVRT.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "开发工程师（搜推业务） 北京 1年以内 本科 JVM Java",
-          "url": "https://www.zhipin.com/job_detail/b3a2b4db34d194fb1HZ53NS7EltQ.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
           "text": "产品经理 (校招通道+转正机会) 北京 在校/应届 本科 用增产品 策略产品",
           "url": "https://www.zhipin.com/job_detail/b4bbe8a97f97d6e30nRy2N2-GFJV.html",
           "same_site": true,
@@ -679,13 +701,6 @@
           "direct_detail": true
         },
         {
-          "text": "语言智能与社会计算助理研究员 北京 在校/应届 博士",
-          "url": "https://www.zhipin.com/job_detail/bdccedf577823ac30nx-2Ny6EFBV.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
           "text": "产品专家实习生（销售实习生） 5天/周 3个月 本科 理想汽车",
           "url": "https://www.zhipin.com/job_detail/be2cde0f5ab11a5803F73Ni5FVBQ.html",
           "same_site": true,
@@ -721,6 +736,13 @@
           "direct_detail": true
         },
         {
+          "text": "游戏领域小语种翻译（可远程） 1-3年 大专 语言桥",
+          "url": "https://www.zhipin.com/job_detail/ca1b953a3f35da0f03Nz3Nq_ElZU.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
           "text": "班主任/学管师-六险一金-外加口语行业top 北京 朝阳区 朝阳公园 经验不限 大专",
           "url": "https://www.zhipin.com/job_detail/cb06bca12226ac7a0nZ_0ti5EVNZ.html",
           "same_site": true,
@@ -730,13 +752,6 @@
         {
           "text": "软件开发工程师 北京 在校/应届 本科 Java Hive",
           "url": "https://www.zhipin.com/job_detail/cbe74d25c0a10bd41Hd92tS_F1ZQ.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "C++开发工程师 北京 在校/应届 本科 C++ Java",
-          "url": "https://www.zhipin.com/job_detail/cc8d963df6e359d40nx72N68FlNX.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -756,15 +771,8 @@
           "direct_detail": true
         },
         {
-          "text": "闲鱼运营（内容运营） 在线 北京 1-3年 大专 不接受无经验牛人 有新媒体运营经验",
+          "text": "闲鱼运营（内容运营） 北京 1-3年 大专 不接受无经验牛人 有新媒体运营经验",
           "url": "https://www.zhipin.com/job_detail/d4fefce43d954de30nx62Ny7FldR.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "软件测试工程师(J18108) 200-250元/天 北京 在校/应届 本科",
-          "url": "https://www.zhipin.com/job_detail/d8cc84819b3763890nd83927EltU.html",
           "same_site": true,
           "allowed": true,
           "direct_detail": true
@@ -775,16 +783,29 @@
           "same_site": true,
           "allowed": true,
           "direct_detail": true
+        },
+        {
+          "text": "外呼客服 北京 经验不限 学历不限 售前客服 无销售性质",
+          "url": "https://www.zhipin.com/job_detail/dcb83e1a0f1b34a103Z42dm_ElFW.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
+        },
+        {
+          "text": "大模型算法工程师 北京 海淀区 上地 经验不限 本科",
+          "url": "https://www.zhipin.com/job_detail/dd1ffdb6c80519ff03Z92Ny7FVFY.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": true
         }
       ],
       "last_error": "",
       "parser_modes": [
         "links",
-        "tables",
         "embedded_json"
       ],
       "source_status": "public_card_leads_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -849,7 +870,7 @@
         "embedded_json"
       ],
       "source_status": "announcement_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -911,7 +932,7 @@
       "last_error": "URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)>",
       "parser_modes": [],
       "source_status": "access_error",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -973,7 +994,7 @@
       "last_error": "URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)>",
       "parser_modes": [],
       "source_status": "access_error",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -1038,7 +1059,7 @@
         "embedded_json"
       ],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -1103,7 +1124,7 @@
         "embedded_json"
       ],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -1168,29 +1189,26 @@
         "embedded_json"
       ],
       "source_status": "announcement_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
       "id": "51job",
       "company": "前程无忧51job",
-      "pages_visited": 70,
-      "records_found": 96,
+      "pages_visited": 65,
+      "records_found": 93,
       "active_candidates": 0,
-      "pending_review": 96,
-      "pages_attempted": 70,
-      "pages_failed": 0,
-      "html_bytes": 11348548,
-      "links_seen": 869,
-      "listing_url_candidates": 142,
-      "listing_urls_visited": 46,
+      "pending_review": 93,
+      "pages_attempted": 67,
+      "pages_failed": 2,
+      "html_bytes": 11245878,
+      "links_seen": 1300,
+      "listing_url_candidates": 147,
+      "listing_urls_visited": 44,
       "listing_pool_size": 320,
       "stale_cycle_urls_pruned": 0,
-      "listing_cursor_next": 2682,
+      "listing_cursor_next": 2706,
       "listing_rotation_groups": {
-        "campus.51job.com/220110new": 1,
-        "campus.51job.com/tdk": 1,
-        "campus.51job.com/asiainfo": 1,
         "campus.51job.com/valeo": 1,
         "campus.51job.com/essilorluxottica": 1,
         "campus.51job.com/bi": 1,
@@ -1198,6 +1216,8 @@
         "campus.51job.com/tdgf": 1,
         "campus.51job.com/dimst2027": 1,
         "campus.51job.com/2027linde": 1,
+        "campus.51job.com/220110new": 1,
+        "campus.51job.com/tdk": 1,
         "campus.51job.com/changfa2027": 1,
         "campus.51job.com/louisvuitton-2027-mt": 1,
         "campus.51job.com/taikai": 1,
@@ -1211,17 +1231,18 @@
         "campus.51job.com/gaojihealth2027": 1,
         "campus.51job.com/ccic2027": 1,
         "campus.51job.com/hstd": 1,
-        "campus.51job.com/cxtc2027": 1
+        "campus.51job.com/cxtc2027": 1,
+        "campus.51job.com/tkholdings": 1
       },
-      "tables_seen": 55,
-      "embedded_json_blocks": 94,
+      "tables_seen": 74,
+      "embedded_json_blocks": 45,
       "role_like_links": 0,
-      "discovery_pages_queued": 63,
+      "discovery_pages_queued": 36,
       "listing_pages_queued": 36,
-      "direct_detail_pages_visited": 20,
+      "direct_detail_pages_visited": 0,
       "direct_detail_links_queued": 0,
       "direct_detail_links_skipped_access_limit": 0,
-      "direct_detail_requests_attempted": 20,
+      "direct_detail_requests_attempted": 0,
       "direct_detail_title_candidates": 0,
       "direct_detail_title_rejected": 0,
       "direct_detail_score_gate_recovered": 0,
@@ -1235,33 +1256,12 @@
       "direct_detail_page_budget": 70,
       "detail_redirects": 0,
       "detail_redirect_samples": [],
-      "direct_detail_samples": [
-        {
-          "url_path": "/changzhou-lys/127031519.html",
-          "page_title": "",
-          "text_preview": "为了更好的访问体验，请进行验证 appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"4ab6f03ff15c89dee50b2b22ec880dd3\",\"traceid\":\"ac11000117984989227564423e00a4\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"FJ2gUMan73YzuCZ6GxCmxKRp8QxBgcNhaIqzpo9VgL0=\"};"
-        },
-        {
-          "url_path": "/changzhou-lys/127563046.html",
-          "page_title": "",
-          "text_preview": "为了更好的访问体验，请进行验证 appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"6dd6f1260d2677374913717a31c1b19e\",\"traceid\":\"ac11000117984989235517195e00c8\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"FJ2gUMan73YzuCZ6GxCmxKRp8QxBgcNhaIqzpo9VgL0=\"};"
-        },
-        {
-          "url_path": "/changzhou-lys/130077837.html",
-          "page_title": "",
-          "text_preview": "为了更好的访问体验，请进行验证 appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"55c55dfca7ba1eafe7a6cfb2a6bd4552\",\"traceid\":\"ac11000117984989244194537e00a4\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"FJ2gUMan73YzuCZ6GxCmxKRp8QxBgcNhaIqzpo9VgL0=\"};"
-        },
-        {
-          "url_path": "/changzhou-lys/130078251.html",
-          "page_title": "",
-          "text_preview": "为了更好的访问体验，请进行验证 appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"2be7e24a581b011eedff8bd4c77af5dc\",\"traceid\":\"ac11000117984989252061871e0167\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"FJ2gUMan73YzuCZ6GxCmxKRp8QxBgcNhaIqzpo9VgL0=\"};"
-        }
-      ],
-      "browser_render_attempts": 31,
-      "browser_render_successes": 31,
+      "direct_detail_samples": [],
+      "browser_render_attempts": 48,
+      "browser_render_successes": 48,
       "browser_render_blocked": 0,
-      "browser_rendered_body_chars": 25869,
-      "browser_rendered_links": 781,
+      "browser_rendered_body_chars": 43313,
+      "browser_rendered_links": 1226,
       "browser_render_samples": [
         {
           "requested_url": "https://xy.51job.com/default-xs.php?lang=e",
@@ -1269,7 +1269,7 @@
           "final_url": "https://xy.51job.com/default-xs.php?lang=e",
           "title": "校园招聘|应届生求职|大学生实习-前程无忧",
           "http_status": 200,
-          "body_chars": 2640,
+          "body_chars": 2654,
           "link_count": 365,
           "body_preview": "首页搜索校园招聘测培商城典范雇主职场资讯企业培训\n...\nAPP下载\n我要招人应届生账号登录\n搜索\n搜索发现：国企管培生事业单位银行教师/老师校招\n校园招聘\n校园宣讲会\n实习频道\n好职位推荐\n论坛\n政府机构/农业\n农业技术员\n饲养员\n畜牧师\n农艺师\n管培生\n管理培训生\n \n销售/客服\n销售专员\n客户代表\n销售工程师\n大客户销售\n电话销售\n互联网技术\nHadoop\n软件工程师\njava\nC/C++\nC#\n人事/行政\nHRBP\n人事专员\n财务/税务/法务\n财务顾问\n财务专员\n财务分析员\n统计员\n成本管理员\n运营\n运营助理\n运营专员\n网站运营\n网络推广\n用户运营\n \n市场/公关\n品牌专员\n市场企划专员\n市场助理\n设计\n平面设计师\n包装设计\nUI设计师\n交互设计师\n视觉设计师\n产品\n移动产品经理\n产",
           "access_limited": false,
@@ -1317,9 +1317,9 @@
           "final_url": "https://campus.51job.com/cimc/post.html",
           "title": "中集集团2027届校园招聘",
           "http_status": 200,
-          "body_chars": 535,
+          "body_chars": 549,
           "link_count": 21,
-          "body_preview": "关于中集\n加入中集\n中集新闻\n成长在中集\n宣讲会行程\nFAQ\n所属业务\n中集集团总部\n集装箱集团\n车辆板块\n能化板块\n空港板块\n海工板块\n物流板块\n中集载具\n \n职位类别\n产品开发\n技术工艺\n技术管理\n品质管理\n人力资源\n生产制造\n销售管理\n资源采购\n财务金融\n \n工作地点\n北京\n深圳\n江苏省\n-张家港\n河北省\n-石家庄\n确定\n所属业务\t所属公司\t岗位名称\t学历\t工作地点\t\n能化板块\t石家庄安瑞科\t会计\t本科\t石家庄\t立即申请\n能化板块\t石家庄安瑞科\t生产技术员\t本科\t石家庄\t立即申请\n能化板块\t圣达因\t储备工程师\t本科\t张家港\t立即申请\n能化板块\t圣达因\t项目技术员\t本科\t张家港\t立即申请\n能化板块\t圣达因\t采购工程师\t本科\t张家港\t立即申请\n空港板块\t德利北京\tC#软件开发工程师\t本科\t",
+          "body_preview": "关于中集\n加入中集\n中集新闻\n成长在中集\n宣讲会行程\nFAQ\n所属业务\n中集集团总部\n集装箱集团\n车辆板块\n能化板块\n空港板块\n海工板块\n物流板块\n中集载具\n \n职位类别\n产品开发\n技术工艺\n技术管理\n品质管理\n人力资源\n生产制造\n销售管理\n资源采购\n财务金融\n人工智能\n \n工作地点\n北京\n深圳\n江苏省\n-张家港\n浙江省\n-宁波\n河北省\n-石家庄\n确定\n所属业务\t所属公司\t岗位名称\t学历\t工作地点\t\n集装箱集团\t宁波中集\t工艺工程师\t本科\t宁波\t立即申请\n集装箱集团\t宁波中集\tIE工程师\t本科\t宁波\t立即申请\n集装箱集团\t宁波中集\t数字化工程师\t本科\t宁波\t立即申请\n集装箱集团\t宁波中集\t智能制造工程师\t本科\t宁波\t立即申请\n集装箱集团\t宁波中集\t电气工程师\t本科\t宁波\t立即申请\n集装箱集团",
           "access_limited": false,
           "error": ""
         },
@@ -1336,35 +1336,35 @@
           "error": ""
         },
         {
-          "requested_url": "https://campus.51job.com/220110New/cmDetail.html?coid=1",
+          "requested_url": "https://campus.51job.com/valeo/coinfo.html?coid=2260941",
           "mode": "playwright",
-          "final_url": "https://campus.51job.com/220110New/cmDetail.html?coid=1",
-          "title": "【中粮集团招聘，求职】中粮集团 前程无忧官方招聘网站",
+          "final_url": "https://campus.51job.com/valeo/jobs.html",
+          "title": "法雷奥企业管理（上海）有限公司",
           "http_status": 200,
-          "body_chars": 893,
-          "link_count": 47,
-          "body_preview": "首页\n感受中粮\n成员企业\n招聘职位\n?\n中粮粮谷\n?\n中粮生物科技\n?\n中粮国际\n?\n中粮信科\n?\n中国纺织\n?\n中粮营养健康研究院\n?\n中粮福临门\n?\n中粮粮谷\n?\n中粮油脂\n?\n中粮饲料\n?\n中粮集团\n?\n我买网\n?\n中国茶叶\n?\n中粮包装\n?\n中粮家佳康\n?\n中粮糖业\n?\n大悦城控股\n?\n中粮贸易\n?\n集团本部\nweb\n--选择成员企业名称--\n--选择职位类别--\n--请选择工作地点--\n中粮贸易\n\n中粮贸易有限公司是中粮集团有限公司所属，中国粮食市场设施体系完善、经营实力雄厚的市场化流通企业。2022年末，资产总额521.22亿元。\n\n我们是小麦、玉米等重要农产品进出口的执行主体；是维护国家粮食安全、服务国家宏观调控的骨干力量；是统筹国际国内两个市场的主力军；是中粮集团全产业链战略",
+          "body_chars": 1172,
+          "link_count": 28,
+          "body_preview": "法雷奥集团\n法雷奥在中国\n在法雷奥工作\n招聘职位\n实习生招聘\n招聘职位\n请选择职能名称\n销售/客服\n互联网技术\n人事/行政\n财务/税务/法务\n运营\n市场/公关\n设计\n产品\n项目经理/管理\n生产制造\n通信/电子\n建筑/房地产\n医药/医疗\n生活服务/零售\n物流/供应链\n采购/贸易\n金融\n汽车\n科研/教育/培训\n餐饮\n能源/环保/化工\n文化/传媒\n高级管理\n咨询/法律/翻译\n酒店/旅游\n政府机构/农业\n管培生\n请选择公司名称\n法雷奥汽车空调湖北有限公司\n台州法雷奥温岭汽车零部件有限公司\n南京法雷奥离合器有限公司\n法雷奥照明湖北技术中心有限公司\n法雷奥市光（中国）车灯有限公司\n法雷奥汽车内部控制（深圳）有限公司\n法雷奥压缩机（长春）有限公司\n法雷奥市光（中国）车灯有限公司佛山分公司\n法雷奥汽车零部件",
           "access_limited": false,
           "error": ""
         },
         {
-          "requested_url": "https://campus.51job.com/tdk/index.html",
+          "requested_url": "https://campus.51job.com/220110New/job.html?coid=6313345",
           "mode": "playwright",
-          "final_url": "https://campus.51job.com/tdk/index.html",
-          "title": "东电化招聘",
+          "final_url": "https://campus.51job.com/220110New/job.html?coid=6313345",
+          "title": "【中粮集团招聘，求职】中粮集团 前程无忧官方招聘网站",
           "http_status": 200,
-          "body_chars": 908,
-          "link_count": 14,
-          "body_preview": "关于TDK\nTDK在中国\n人才培养\n职位投递\n公司官网\n12345678\n职位搜索\n--请选择工作地点--\n上海\n广东省\n-东莞\n深圳\n江苏省\n-苏州\n-无锡\n福建省\n-厦门\n辽宁省\n-大连\n--请选择发布职能--\n业务拓展经理/主管\n市场/营销/拓展经理\n材料工程师\n机械设计\n人事主管\n电气工程师\nIT技术支持\n销售经理\n日语翻译\n电池/电源开发\n销售工程师\n生产主管\n生产领班/组长\n厂务\n质检员QC\n普工/操作工\n客户质量工程师\n机修工\nFAE 现场应用工程师\n失效分析工程师(FA)\n系统工程师\n--请选择公司名称--\n东电化（中国）投资有限公司\n东电化（中国）投资有限公司\nTDK大连电子有限公司\nTDK（苏州）电子有限公司\n厦门TDK有限公司\n东电化（东莞）科技有限公司\n职位搜索 ：\n",
+          "body_chars": 389,
+          "link_count": 66,
+          "body_preview": "首页\n感受中粮\n成员企业\n招聘职位\n?\n中粮粮谷\n?\n中粮生物科技\n?\n中粮国际\n?\n中粮信科\n?\n中国纺织\n?\n中粮营养健康研究院\n?\n中粮福临门\n?\n中粮粮谷\n?\n中粮油脂\n?\n中粮饲料\n?\n中粮集团\n?\n我买网\n?\n中国茶叶\n?\n中粮包装\n?\n中粮家佳康\n?\n中粮糖业\n?\n大悦城控股\n?\n中粮贸易\n?\n集团本部\nweb\n--选择成员企业名称--\n--选择职位类别--\n--请选择工作地点--\n中粮粮谷\n\n暂无职位~\n\n\t中粮粮谷\n\t中粮生物科技\n\t中粮国际\n\t中粮信科\n\t中国纺织\n\t中粮营养健康研究院\n\t中粮福临门\n\t中粮粮谷\n\t中粮油脂\n\t中粮饲料\n\t中粮集团\n\t我买网\n\t中国茶叶\n\t中粮包装\n\t中粮家佳康\n\t中粮糖业\n\t大悦城控股\n\t中粮贸易\n\t集团本部\n未经51job.com 同意",
           "access_limited": false,
           "error": ""
         }
       ],
-      "role_records": 79,
-      "public_list_leads": 79,
+      "role_records": 77,
+      "public_list_leads": 77,
       "public_card_leads": 0,
       "direct_detail_role_records": 0,
-      "announcement_records": 17,
+      "announcement_records": 16,
       "portal_entries": 0,
       "sample_title": "校园招聘|应届生求职|大学生实习-前程无忧",
       "role_title_samples": [
@@ -1451,197 +1451,8 @@
       ],
       "link_samples": [
         {
-          "text": "招采管理",
-          "url": "https://jobs.51job.com/all/170133580.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "税务专员",
-          "url": "https://jobs.51job.com/all/170134329.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "数据中台架构师",
-          "url": "https://jobs.51job.com/all/170783119.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂体系数字化部人工智能技术工程师",
-          "url": "https://jobs.51job.com/all/173048689.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂体系数字化部数据治理工程师",
-          "url": "https://jobs.51job.com/all/173048794.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂财务部财务专员岗位",
-          "url": "https://jobs.51job.com/all/173048844.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂餐饮事业部品牌传播岗",
-          "url": "https://jobs.51job.com/all/173048908.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂营销公司销售管理总监岗",
-          "url": "https://jobs.51job.com/all/173048947.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂营销公司市场总监岗",
-          "url": "https://jobs.51job.com/all/173048986.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂营销公司公关媒介总监岗",
-          "url": "https://jobs.51job.com/all/173049052.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "中粮油脂特种油事业部特种油脂研发工程师岗位",
-          "url": "https://jobs.51job.com/all/173049273.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "审计数智化管理岗",
-          "url": "https://jobs.51job.com/all/174149356.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "投资审计与后评价岗",
-          "url": "https://jobs.51job.com/all/174149563.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "境外审计岗（IT 和数智化方向）",
-          "url": "https://jobs.51job.com/all/174149656.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "境内审计高级经理",
-          "url": "https://jobs.51job.com/all/174149855.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "责任追究岗",
-          "url": "https://jobs.51job.com/all/174149902.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "整改管理岗",
-          "url": "https://jobs.51job.com/all/174149994.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "薪酬绩效岗",
-          "url": "https://jobs.51job.com/all/174374826.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/127031519.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/127563046.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/130077837.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/130078251.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/130145311.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/130146031.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/130155762.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/130156116.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "立即申请",
-          "url": "https://jobs.51job.com/changzhou-lys/130159229.html?s=sou_sou_soulb&t=0",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": true
-        },
-        {
-          "text": "客户经理 8千-1.5万 1年及以上 本科 销售 市场营销 银行 中银富登村镇银行 金华 武义县",
-          "url": "https://q.yingjiesheng.com/jobdetail/152990001.html",
+          "text": "物业工程维修 5.5-6.5千·14薪 1年及以上 高中 应急维修 故障报修 上海新张江物业管理 上海 浦东新区",
+          "url": "https://q.yingjiesheng.com/jobdetail/139568099.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
@@ -1654,92 +1465,92 @@
           "direct_detail": true
         },
         {
-          "text": "艺人商务/艺人统筹AM 1-1.5万 1年 本科 英语 落地执行 活动执行 上海乐智广告传播 上海 静安区",
-          "url": "https://q.yingjiesheng.com/jobdetail/164025821.html",
+          "text": "报关员 7千-1万 1年及以上 大专 国际贸易学 物流管理 香远国际物流（上海） 上海 虹口区",
+          "url": "https://q.yingjiesheng.com/jobdetail/172627787.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "叉车工 6-7千 1年及以上 中技/中专 安全管理 装卸 上海艾镇新材料 上海 金山区",
-          "url": "https://q.yingjiesheng.com/jobdetail/168533512.html",
+          "text": "VIP门诊护士护士 8千-1.2万 1年及以上 大专 护理学 护理 上海安大投资 上海 浦东新区",
+          "url": "https://q.yingjiesheng.com/jobdetail/172875036.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "上海软件销售/设计软件/二维/三维 1.2-2万·13薪 1年及以上 大专 工业软件 设计软件 鸣意信息科技（上海） 上海 闵行区",
-          "url": "https://q.yingjiesheng.com/jobdetail/169404038.html",
+          "text": "08-SH-系统建模与性能分析工程师 2-3万·15薪 在校生/应届生 硕士 上海兆芯集成电路 上海",
+          "url": "https://q.yingjiesheng.com/jobdetail/173106976.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "光机装调助理工程师 8千-1.2万·13薪 1年及以上 大专 光学工程 机械 中科霖仪（台州）科技 上海 闵行区",
-          "url": "https://q.yingjiesheng.com/jobdetail/172473949.html",
+          "text": "电话外呼专员 8千-1.6万 无需经验 高中 普通话 电销 五险一金 上海今财通商务服务 上海 浦东新区",
+          "url": "https://q.yingjiesheng.com/jobdetail/173236009.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "大众燃气技能岗（2027届） 10-12万/年 在校生/应届生 本科 上海大众燃气 上海",
-          "url": "https://q.yingjiesheng.com/jobdetail/173515554.html",
+          "text": "财务专员 15-30万/年 在校生/应届生 硕士 会计学 财务管理 上海贝岭 上海",
+          "url": "https://q.yingjiesheng.com/jobdetail/173453421.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "申能燃料调运管理（2027届） 14-21万/年 在校生/应届生 本科 上海申能燃料 上海",
-          "url": "https://q.yingjiesheng.com/jobdetail/173515931.html",
+          "text": "申能保险管培生（人力资源方向）（2027届） 14-21万/年 在校生/应届生 硕士 申能财产保险 上海",
+          "url": "https://q.yingjiesheng.com/jobdetail/173526097.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "畅联股份2027届储备人才 8-9万/年 在校生/应届生 本科 交通运输 上海畅联国际物流 上海 浦东新区",
-          "url": "https://q.yingjiesheng.com/jobdetail/173582452.html",
+          "text": "国企正编-土建施工员 1-1.3万 1年及以上 大专 土木工程 办公软件 前锦网络信息技术（上海） 上海 浦东新区",
+          "url": "https://q.yingjiesheng.com/jobdetail/173874533.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "主系统设计岗(J10154) 1.6-3万 在校生/应届生 硕士 上海核工程研究设计院 上海",
-          "url": "https://q.yingjiesheng.com/jobdetail/173625396.html",
+          "text": "采购助理 3-4千 无需经验 大专 数据分析 erp 上海嵘峥智能科技 上海 闵行区",
+          "url": "https://q.yingjiesheng.com/jobdetail/173970566.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "浦东临港新能源装配工 7.8-8.5千 无需经验 质检 仓库 提供住宿 工作餐 上海晨宇人力资源 上海",
-          "url": "https://q.yingjiesheng.com/jobdetail/174083922.html",
+          "text": "在线客服（上海客户中心） 20-30万/年 1年及以上 本科 经济学 金融 经济 国泰海通证券股份有限公司上海青浦分 上海 青浦区",
+          "url": "https://q.yingjiesheng.com/jobdetail/174626145.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "食堂阿姨 3千及以下 无需经验 洗碗 健康证 洗菜 食堂 上海干巷车镜实业 上海 金山区",
-          "url": "https://q.yingjiesheng.com/jobdetail/174185926.html",
+          "text": "研究所电力设备和新能源实习生 50元/天 在校生/应届生 硕士 3天/周·3个月 开源证券 上海 浦东新区",
+          "url": "https://q.yingjiesheng.com/jobdetail/174628513.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "制单员 6-6.5千 1年及以上 大专 办公软件 excel 浙江大菱海洋食品 上海 杨浦区",
-          "url": "https://q.yingjiesheng.com/jobdetail/174337088.html",
+          "text": "质管部实习生 3千及以下 在校生/应届生 大专 中医药类 华润三九医药 合肥 包河区",
+          "url": "https://q.yingjiesheng.com/jobdetail/174629427.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "粉末冶金技术员 8千-1万 1年 本科 机械工程 材料类 英语 上海汽车粉末冶金 上海 宝山区",
-          "url": "https://q.yingjiesheng.com/jobdetail/174597831.html",
+          "text": "人力资源实习生（招聘方向） 145元/天 在校生/应届生 本科 5天/周·6个月 上海耀雪置业 上海 浦东新区",
+          "url": "https://q.yingjiesheng.com/jobdetail/174633290.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
         },
         {
-          "text": "运维专员 6-8千·15薪 在校生/应届生 本科 通信类 上海浦东东方有线网络 上海 浦东新区",
-          "url": "https://q.yingjiesheng.com/jobdetail/174612870.html",
+          "text": "培训顾问/课程顾问（虹口校区） 15-30万/年 无需经验 本科 人力资源管理（公共管理类） 上海汽车集团股份有限公司培训中心 上海",
+          "url": "https://q.yingjiesheng.com/jobdetail/82573120.html",
           "same_site": false,
           "allowed": false,
           "direct_detail": true
@@ -1782,13 +1593,6 @@
         {
           "text": "社会招聘",
           "url": "http://campus.51job.com/BI/recruitSociety.html",
-          "same_site": true,
-          "allowed": true,
-          "direct_detail": false
-        },
-        {
-          "text": "广告 中国大地保险2027校园招聘",
-          "url": "http://campus.51job.com/ccic2027",
           "same_site": true,
           "allowed": true,
           "direct_detail": false
@@ -2009,16 +1813,212 @@
           "same_site": true,
           "allowed": true,
           "direct_detail": false
+        },
+        {
+          "text": "? 大悦城控股",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=16",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮营养健康研究院",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=17",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中企联合油脂",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=18",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮油脂",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=2",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮粮谷",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=3",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮生科",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=4",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮糖业",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=5",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中国纺织",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=6",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮科工",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=7",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮酒业",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=8",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中可饮料",
+          "url": "https://campus.51job.com/220110New/cmDetail.html?coid=9",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "首页",
+          "url": "https://campus.51job.com/220110New/index.html",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 集团本部",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310302",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮贸易",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310326",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 大悦城控股",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310335",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮糖业",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310347",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮家佳康",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310348",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮包装",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310363",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中国茶叶",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310366",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 我买网",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3310376",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮集团",
+          "url": "https://campus.51job.com/220110New/job.html?coid=3373108",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮饲料",
+          "url": "https://campus.51job.com/220110New/job.html?coid=4212291",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮油脂",
+          "url": "https://campus.51job.com/220110New/job.html?coid=4244484",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮粮谷",
+          "url": "https://campus.51job.com/220110New/job.html?coid=4255707",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮福临门",
+          "url": "https://campus.51job.com/220110New/job.html?coid=4285797",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮营养健康研究院",
+          "url": "https://campus.51job.com/220110New/job.html?coid=4478569",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中国纺织",
+          "url": "https://campus.51job.com/220110New/job.html?coid=5114228",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
+        },
+        {
+          "text": "? 中粮信科",
+          "url": "https://campus.51job.com/220110New/job.html?coid=5144194",
+          "same_site": true,
+          "allowed": true,
+          "direct_detail": false
         }
       ],
-      "last_error": "",
+      "last_error": "TimeoutError: The read operation timed out",
       "parser_modes": [
         "links",
         "tables",
         "embedded_json"
       ],
       "source_status": "public_list_leads_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -2082,25 +2082,25 @@
         "embedded_json"
       ],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
       "id": "iguopin",
       "company": "国聘",
       "pages_visited": 21,
-      "records_found": 127,
+      "records_found": 0,
       "active_candidates": 0,
-      "pending_review": 127,
+      "pending_review": 0,
       "pages_attempted": 21,
       "pages_failed": 0,
-      "html_bytes": 4959040,
-      "links_seen": 1050,
+      "html_bytes": 4144436,
+      "links_seen": 483,
       "listing_url_candidates": 0,
       "listing_urls_visited": 21,
       "listing_pool_size": 5,
       "stale_cycle_urls_pruned": 0,
-      "listing_cursor_next": 582,
+      "listing_cursor_next": 587,
       "listing_rotation_groups": {
         "www.iguopin.com/job": 5
       },
@@ -2130,8 +2130,8 @@
       "browser_render_attempts": 21,
       "browser_render_successes": 21,
       "browser_render_blocked": 0,
-      "browser_rendered_body_chars": 46083,
-      "browser_rendered_links": 714,
+      "browser_rendered_body_chars": 9844,
+      "browser_rendered_links": 294,
       "browser_render_samples": [
         {
           "requested_url": "https://www.iguopin.com/job",
@@ -2139,9 +2139,9 @@
           "final_url": "https://www.iguopin.com/job",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2156,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n产品运营岗\n「雄安新区-容城」\n面议社招5-10年本科\n其他职位\n中国雄安集团数字城市科技有限公司\n雄安数智创新发展有限公司\n国企\n100-300人\n其他",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         },
@@ -2151,9 +2151,9 @@
           "final_url": "https://www.iguopin.com/job/list?keyword=AI",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2161,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\nAI专家\n「佛山-禅城区」\n30~55K社招3-5年本科\n人工智能研发高级经理\n佛山市国星光电股份有限公司\n佛山市国星光电股份有限公司\n上市公司\n2000",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         },
@@ -2163,9 +2163,9 @@
           "final_url": "https://www.iguopin.com/job/list?keyword=%E7%AE%97%E6%B3%95",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2112,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n算法\n「南京」\n面议校招应届生硕士\n中材国际智能科技有限公司\n中材国际智能科技有限公司\n国企\n500-1000人\n专业技术服务业\n算法研发\n「北京-海淀区",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         },
@@ -2175,9 +2175,9 @@
           "final_url": "https://www.iguopin.com/job/list?keyword=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2083,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n人工智能\n「海外」\n面议校招应届生硕士\n其他职位\n海安控股有限公司\n海安控股有限公司\n港澳台投资\n不公开\n商务服务业\n人工智能\n「北京-朝阳区等」\n校招硕",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         },
@@ -2187,9 +2187,9 @@
           "final_url": "https://www.iguopin.com/job/list?keyword=AIGC",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2311,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\nAIGC技术服务（实习）\n「上海-浦东新区」\n150~250元/天实习在校生本科\n编剧\n上海礼遇佳楠科技有限公司\n上海礼遇佳楠科技有限公司\n民营企业\n50",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         },
@@ -2199,9 +2199,9 @@
           "final_url": "https://www.iguopin.com/job/list?keyword=%E8%AE%BE%E8%AE%A1",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2218,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n设计\n「济南-历下区」\n面议社招经验不限大专\n平面设计专员/助理PhotoShop广告设计···\n山东盛钦网络科技有限公司\n山东盛钦网络科技有限公司\n民营",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         },
@@ -2211,9 +2211,9 @@
           "final_url": "https://www.iguopin.com/job/list?keyword=%E6%96%B0%E5%AA%92%E4%BD%93%E8%BF%90%E8%90%A5",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2127,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n新媒体运营\n「上海-闵行区」\n13~18K社招3-5年本科\n其他职位\n南方寝饰科技有限公司\n南方寝饰科技有限公司\n民营企业\n不公开\n纺织业\n新媒体运营\n「",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         },
@@ -2223,102 +2223,22 @@
           "final_url": "https://www.iguopin.com/job/list?keyword=%E8%BF%90%E8%90%A5",
           "title": "招聘信息-国聘",
           "http_status": 200,
-          "body_chars": 2113,
-          "link_count": 34,
-          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部在校生应届生经验不限1年以内1-3年1-5年3-5年5-10年10-15年15-20年20年以上\n性质\n全部社招校招公职类实习见习兼职\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n运营\n「广州」\n11.7~14K校招应届生硕士\n其他职位\n康方药业有限公司\n康方药业有限公司\n中外合资\n不公开\n医药制造业\n平台运营岗(汽车出海方向)\n「",
+          "body_chars": 468,
+          "link_count": 14,
+          "body_preview": "全国站[切换]\n首页国聘行动\n友好企业求职服务\n社会招聘校园招聘国聘高端招聘会高校专区\n我要招人\n登录/注册\n搜 索\n国聘官方\n知行订阅\n城市\n全部北京上海天津重庆广州深圳苏州南京杭州大连成都武汉西安全部地区 >\n薪资\n全部5K以下5K-10K10K-20K20K-40K40K-60K60K以上自定义\n经验\n全部\n性质\n全部\n更多\n学历要求\n专业要求\n单位性质\n单位规模\n融资阶段\n行业领域\n职位类别\n更新时间\n高端职位\n对不起，没有找到符合您条件的职位！\n放宽您的查找条件也许有更多合适您的职位哦~\n登录/注册\n意见反馈\n在线客服\n在线笔试平台\n在线测评平台\n在线学习平台\n人力资源综合管理平台\n频道链接\n宣讲会\n国聘快招\n实习专区\n关于我们\n联系我们\n人力资源服务许可证\n营业执照\n产品服务\n使",
           "access_limited": false,
           "error": ""
         }
       ],
-      "role_records": 126,
-      "public_list_leads": 126,
+      "role_records": 0,
+      "public_list_leads": 0,
       "public_card_leads": 0,
       "direct_detail_role_records": 0,
-      "announcement_records": 1,
+      "announcement_records": 0,
       "portal_entries": 0,
       "sample_title": "招聘信息-国聘",
-      "role_title_samples": [
-        "实习生（辅助数据处理岗）",
-        "核算会计",
-        "AI剪辑师",
-        "AI产品经理",
-        "AI产品经理",
-        "AI产品经理",
-        "算法研发",
-        "基带算法设计"
-      ],
-      "role_field_samples": [
-        {
-          "title": "实习生（辅助数据处理岗）",
-          "company": "广东交科检测有限公司",
-          "city": "全国",
-          "salary": "",
-          "degree": "大专",
-          "source_url": "https://www.iguopin.com/job",
-          "field_lengths": {
-            "description": 0,
-            "responsibilities": 0,
-            "requirements": 0,
-            "benefits": 0
-          }
-        },
-        {
-          "title": "核算会计",
-          "company": "北京天顺长城液压科技有限公司",
-          "city": "全国",
-          "salary": "",
-          "degree": "本科",
-          "source_url": "https://www.iguopin.com/job",
-          "field_lengths": {
-            "description": 0,
-            "responsibilities": 0,
-            "requirements": 0,
-            "benefits": 0
-          }
-        },
-        {
-          "title": "AI剪辑师",
-          "company": "雄安上劲科技有限公司",
-          "city": "全国",
-          "salary": "",
-          "degree": "本科",
-          "source_url": "https://www.iguopin.com/job/list?keyword=AI",
-          "field_lengths": {
-            "description": 0,
-            "responsibilities": 0,
-            "requirements": 0,
-            "benefits": 0
-          }
-        },
-        {
-          "title": "AI产品经理",
-          "company": "长沙迪迈科技股份有限公司",
-          "city": "全国",
-          "salary": "6~12K",
-          "degree": "硕士",
-          "source_url": "https://www.iguopin.com/job/list?keyword=AI",
-          "field_lengths": {
-            "description": 0,
-            "responsibilities": 0,
-            "requirements": 0,
-            "benefits": 0
-          }
-        },
-        {
-          "title": "AI产品经理",
-          "company": "新奥集团股份有限公司",
-          "city": "全国",
-          "salary": "",
-          "degree": "本科",
-          "source_url": "https://www.iguopin.com/job/list?keyword=AI",
-          "field_lengths": {
-            "description": 0,
-            "responsibilities": 0,
-            "requirements": 0,
-            "benefits": 0
-          }
-        }
-      ],
+      "role_title_samples": [],
+      "role_field_samples": [],
       "link_samples": [
         {
           "text": "登录/注册",
@@ -2619,8 +2539,8 @@
       "parser_modes": [
         "links"
       ],
-      "source_status": "public_list_leads_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "source_status": "reachable_no_records",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -2685,7 +2605,7 @@
         "embedded_json"
       ],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -2750,7 +2670,7 @@
         "embedded_json"
       ],
       "source_status": "announcement_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -2762,7 +2682,7 @@
       "pending_review": 1,
       "pages_attempted": 7,
       "pages_failed": 0,
-      "html_bytes": 1297906,
+      "html_bytes": 1297999,
       "links_seen": 0,
       "listing_url_candidates": 0,
       "listing_urls_visited": 0,
@@ -2912,7 +2832,7 @@
         "embedded_json"
       ],
       "source_status": "ok",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -2922,30 +2842,30 @@
       "records_found": 1,
       "active_candidates": 0,
       "pending_review": 1,
-      "pages_attempted": 602,
-      "pages_failed": 2,
-      "html_bytes": 16427274,
-      "links_seen": 55775,
-      "listing_url_candidates": 1510,
-      "listing_urls_visited": 289,
+      "pages_attempted": 612,
+      "pages_failed": 12,
+      "html_bytes": 17359993,
+      "links_seen": 58678,
+      "listing_url_candidates": 1615,
+      "listing_urls_visited": 275,
       "listing_pool_size": 3000,
       "stale_cycle_urls_pruned": 0,
-      "listing_cursor_next": 49826,
+      "listing_cursor_next": 50026,
       "listing_rotation_groups": {
-        "yjs-role-city": 65,
-        "yjs-major-city": 64,
-        "yjs-search": 7,
-        "yjs-subject-city": 64
+        "yjs-subject-city": 59,
+        "yjs-major-city": 59,
+        "yjs-role-city": 58,
+        "yjs-search": 24
       },
-      "tables_seen": 19429,
-      "embedded_json_blocks": 868,
+      "tables_seen": 21947,
+      "embedded_json_blocks": 877,
       "role_like_links": 0,
-      "discovery_pages_queued": 761,
+      "discovery_pages_queued": 766,
       "listing_pages_queued": 230,
-      "direct_detail_pages_visited": 229,
+      "direct_detail_pages_visited": 234,
       "direct_detail_links_queued": 0,
       "direct_detail_links_skipped_access_limit": 0,
-      "direct_detail_requests_attempted": 229,
+      "direct_detail_requests_attempted": 234,
       "direct_detail_title_candidates": 0,
       "direct_detail_title_rejected": 0,
       "direct_detail_score_gate_recovered": 0,
@@ -2963,22 +2883,22 @@
         {
           "url_path": "/jobdetail/170935981",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬʫX 6# jY y02뚒m XO > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000fMFjBiԕzNR,\u0015H)Xb\u0004iP6=\\ \u0005Va~P0fS kJx\u0011ER Qgke\u0001[\\X+Pc3 \u0010y\u000e\u001a6(3\u0010n3\\(\u0011qm^lݛuG: < %4xZSC1l^. KU1¨tqk\u000ey lk\u0005m\u0010Ή\u0011 hlyS&N o\u0010^uu`\u0006\u0014u= \u0018nlv*zuk.ݲ\u001aG\u0017p'mE\u0006qqn_\u000eWخ/;\b D\u0012(CCН@\u0017\u001acFkPXV m J < s\u0015{,"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬbY6(&͛p2j «ٲ'YO > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000fMFjBiԕzNR,\u0015H)Xb\u0004iP6=\\ \u0005Va~P0fS kJx\u0011ER Qgke\u0001[\\X+Pc3 \u0010y\u000e\u001a6(3\u0010n3\\(\u0011qm^lݛuG: < %4xZSC1l^. KU1¨tqk\u000ey lk\u0005m\u0010Ή\u0011 hlyS&N o\u0010^uu`\u0006\u0014u= \u0018nlv*zuk.ݲ\u001aG\u0017p'mE\u0006qqn_\u000eWخ/;\b D\u0012(CCН@\u0017\u001acFkPXV m J < s\u0015{,\u0012k"
         },
         {
           "url_path": "/jobdetail/173508261",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬʫ* < ˫i < ϫ˦g{ڬsڜH\"*O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000f!V54J{='C)lG KB],14G[(us W.؂YF0{u?(\u0018éĵIErs%\bڢrרʳ\\.\u0015f(ѱ\u0019\u0006n < \u0007 n\u001b\u0014E\u0019N\b7\u0019.j8C6H/ͺ# \u0012Iv\u001aV \u0011\u0004ڗ////_\u0014 {\u0019c>Q* +(u\u000fZ\u000e$J < \u000f T8,Q;+jt%T{I0f\u0005WkEѦ \u0010Ke&0B BHtЋk}!9>\u000e+b`1Y FMͫ\u000e\u0007 }vrbN(hb"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬbY6o\u0002'yɜH\u000eK˫.qIٞ-(O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000fMFjBiԕzNR,\u0015H)Xb\u0004iP6=\\ \u0005Va~P0fS kJx\u0011ER Qgke\u0001[\\X+Pc3 \u0010y\u000e\u001a6(3\u0010n3\\(\u0011qm^lݛuG: < %4xZSC1l^. KU1¨tqk\u000ey lk\u0005m\u0010Ή\u0011 hlyS&N o\u0010^uu`\u0006\u0014u= \u0018nlv*zuk.ݲ\u001aG\u0017p'mE\u0006qqn_\u000eWخ/;\b D\u0012(CCН@\u0017\u001acFkPXV m J < s\u0015"
         },
         {
-          "url_path": "/job-008-163-308.html",
+          "url_path": "/job-008-171-059.html",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬʫh\u0016籎\"˲p˜8*ɼ$ q < =~s@Z\u0019~G\u0004\u0012 \u0016 _tc \u000f!x>) [s\u0003rdz1}; -TeMǒD`umF\u0004Y\u0014lF0Y4yVr\u0019ex;n2~\u0007\u0015Tk \u00030w\u0000ywXԝ=lߗۭ\u001bՆ7D |c \u0000 :Hg ouvS,+k })\bK7fWߺ\u000f4; < .7n0IJ /b:ʽMLe!CSix1ϟ̹%y\u000e\"핛\u0003Io|}4\u0013s n\u0010].Խpܯ~\u0004\b>nCF%\u00130J+ˑQ&\u0002Gy?M x=#@q]/>ǏY3 =b\u000fBS\u000e\u0000w7!~F0F/\u0013\"_ \u0001&\u001b?YgAM˗g\u0010N{AB;8+P̳w\u000fg? Bp\u0002\u0004!\u00108&t'P:!Xњ15l Bۂ).O4 s \u001abP1vBځ+\u000f*]Q *TnMA@l1~0\u001a\\e]T ӏ\u00051\u0012ZdrU{\u0004p:hd `\u0016(w1gl~zp7,ťDAiQFؐX\\F^bq\u0001a-D[\u001bɸP \u0011\u0017F@{ P\u001ax \b\u0002˗˗/_z 1O(\u0006a\u0015\u0007-\u0007`Q%jxt[ b\u000f.^y[&#Q6Vq Лݺ]\u0016P`\u0012z|\u0006%[X\u0019% z W\"pw8-C 7vI]sivk3Z;dPhbS gU-]_+\u0014\u0018_\u001ar(\u000e~F\u0015+\u0016Eٺ Hh޹wAvu,{W* 7=\u0017(br,Eés|8 9@Q)􈁸Z;\u0011 * b\u0016ި \u00155\u0012=\\"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬbY-;2+ɞ%x\u0012ˈⱒ(ı1\u000e h)O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000fMFjBiԕzNR,\u0015H)Xb\u0004iP6=\\ \u0005Va~P0fS kJx\u0011ER Qgke\u0001[\\X+Pc3 \u0010y\u000e\u001a6(3\u0010n3\\(\u0011qm^lݛuG: < %4xZSC1l^. KU1¨tqk\u000ey lk\u0005m\u0010Ή\u0011 hlyS&N o\u0010^uu`\u0006\u0014u= \u0018nlv*zuk.ݲ\u001aG\u0017p'mE\u0006qqn_\u000eWخ/;\b D\u0012(CCН@\u0017\u001acFkPXV m J < s"
         },
         {
-          "url_path": "/job-008-160-512.html",
+          "url_path": "/job-008-019-989.html",
           "page_title": "",
-          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬʫ9X J ǘ#K+2ʚʋ ڦ \"O > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000fMFjBiԕzNR,\u0015H)Xb\u0004iP6=\\ \u0005Va~P0fS kJx\u0011ER Qgke\u0001[\\X+Pc3 \u0010y\u000e\u001a6(3\u0010n3\\(\u0011qm^lݛuG: < %4xZSC1l^. KU1¨tqk\u000ey lk\u0005m\u0010Ή\u0011 hlyS&N o\u0010^uu`\u0006\u0014u= \u0018nlv*zuk.ݲ\u001aG\u0017p'mE\u0006qqn_\u000eWخ/;\b D\u0012(CCН@\u0017\u001acFkPXV m J < s\u0015{"
+          "text_preview": "\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003|\u0007_=w\u0007\u0016(\u0007ϲ{H\"'\u0011\u0004{\"I !@\u0004Uu\u0019 s%uWW=\u0015:H \\ܭFe`~?\\|7YC߼|\u0006[_? c3`Fs6$ڬbY+X\u0012+ˊȬx x\u000e (&#b #pO > V 8}aG5?ظ\u00070{ < O\u0000 9L`\u000e\u0007w UYӱ$Ѵ8׵\u0019\u0013dQ\u0019dUYeގO︵\u000f`a W$R鯑{8F\u000fq\u00034\u0015bRwR_nnT\u001b[\u00107DA{\u0002~ %`gKMLVbϯ X/ݔ_C~>|ܸ)$)3+6iw3 3Q{\u000e \u000e\u000er;O < 2n\u001894\u000f|Wn\"\u000fL'妿ѴOO}̺CtRq\u0011 翻 \u001bL(믯,GF\b 6QS/I\u0000u=wn ?f|%?kj UGkO\u0005;\u0000`t\u0019 \u001b2O\u0004w\u0004llf\u0005\u00196\u0019w/_Ap;\u0005Q iLC@3 }w;?,L߿_\u0019` o#B{x/RZ!nqGz\u0014lB!O0{ ǿ>fWrKXl}3@\u000f\u0002 ?뀋' xڇ{EL\u0013]\u0013 < :j[/}wfp8ƅӠ Mǁt|>1`.\u0014\u001bqB\u0019@jo^ P 3c5Kw'㠧%&zRY\u000f!`54J{='C)lG KB],14G[(us W.؂YF0{u?(\u0018éĵIErs%\bڢrרʳ\\.\u0015f(ѱ\u0019\u0006n < \u0007 n\u001b\u0014E\u0019N\b7\u0019.j8C6H/ͺ# \u0012Iv\u001aV \u0011\u0004ڗ////_\u0014 {\u0019c>Q* +(u\u000fZ\u000e$J < \u000f T8,Q;+jt%T{I0f\u0005WkEѦ \u0010Ke&0B BHtЋk}!9>\u000e+b`1Y FMͫ\u000e\u0007 }vrbN(hb"
         }
       ],
       "browser_render_attempts": 0,
@@ -3004,8 +2924,8 @@
         "embedded_json"
       ],
       "source_status": "announcement_only",
-      "last_run_at": "2026-12-30T10:40:57+00:00",
-      "run_scope": "source_subset"
+      "last_run_at": "2026-12-30T19:53:49+00:00",
+      "run_scope": "all_enabled_sources"
     },
     {
       "id": "cmb",
@@ -3066,7 +2986,7 @@
       "last_error": "",
       "parser_modes": [],
       "source_status": "reachable_no_records",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -3131,25 +3051,25 @@
         "embedded_json"
       ],
       "source_status": "announcement_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
       "id": "nowcoder",
       "company": "牛客",
       "pages_visited": 70,
-      "records_found": 52,
-      "active_candidates": 4,
-      "pending_review": 48,
+      "records_found": 55,
+      "active_candidates": 6,
+      "pending_review": 49,
       "pages_attempted": 70,
       "pages_failed": 0,
-      "html_bytes": 5630385,
+      "html_bytes": 5615483,
       "links_seen": 3794,
       "listing_url_candidates": 0,
       "listing_urls_visited": 11,
       "listing_pool_size": 11,
       "stale_cycle_urls_pruned": 0,
-      "listing_cursor_next": 1301,
+      "listing_cursor_next": 1312,
       "listing_rotation_groups": {
         "www.nowcoder.com/jobs": 8,
         "nowpick.nowcoder.com/jobs": 3
@@ -3180,17 +3100,17 @@
         {
           "url_path": "/jobs/detail/462572",
           "page_title": "27届校招-PCB工程师 (西安)(J12276)_诺瓦星云校招_牛客网",
-          "text_preview": "27届校招-PCB工程师 (西安)(J12276)_诺瓦星云校招_牛客网 logo 首页 题库 公司真题 专项练习 面试题库 在线编程 面试 面试经验 AI 模拟面试 简历 求职 学习 基础学习课 实战项目课 求职辅导课 专栏&文章 竞赛 搜索 我要招人 发布职位 发布职位、邀约牛人 更多企业解决方案 AI面试、笔试、校招、雇品 HR免费试用AI面试 最新面试提效必备 登录 / 注册 校招 职位详情页 27届校招-PCB工程师 (西安)(J12276) 薪资面议 PCB工程师 西安 本科 2027届 收藏 已结束 诺瓦星云 刚刚在线 西安诺瓦星云科技股份有限公司·HR 反馈率：74% | 反馈时长：5天 毕业要求：2027届 投递时间：2026年8月21日-2029年8月21日 岗位职责 ★我们是谁： 诺瓦星云・硬件部丨PCB 设计团队——诺瓦深耕LED显示控制&视频控制硬件十余年，PCB 设计团队是硬件研发的核心支撑环节，承担公司全产品线 PCB Layout 设计，覆盖高速数字、电源、射频等多种板型，涉及高层数高密板及 HDI 设计；以 Cadence Allegro 为主力设计平台，建有完整的设计规范与评审流程。 ★多元化的PCB业务方向：不限于高速数字板、电源板、射频板、高层数高密板 / HDI等等 ————————— ●岗位职责 1.入职即做（导师带教下独立承担） - 协"
+          "text_preview": "27届校招-PCB工程师 (西安)(J12276)_诺瓦星云校招_牛客网 logo 首页 题库 公司真题 专项练习 面试题库 在线编程 面试 面试经验 AI 模拟面试 简历 求职 学习 基础学习课 实战项目课 求职辅导课 专栏&文章 竞赛 搜索 我要招人 发布职位 发布职位、邀约牛人 更多企业解决方案 AI面试、笔试、校招、雇品 HR免费试用AI面试 最新面试提效必备 登录 / 注册 校招 职位详情页 27届校招-PCB工程师 (西安)(J12276) 薪资面议 PCB工程师 西安 本科 2027届 收藏 已结束 诺瓦星云 2分钟前在线 西安诺瓦星云科技股份有限公司·HR 反馈率：74% | 反馈时长：5天 毕业要求：2027届 投递时间：2026年8月21日-2029年8月21日 岗位职责 ★我们是谁： 诺瓦星云・硬件部丨PCB 设计团队——诺瓦深耕LED显示控制&视频控制硬件十余年，PCB 设计团队是硬件研发的核心支撑环节，承担公司全产品线 PCB Layout 设计，覆盖高速数字、电源、射频等多种板型，涉及高层数高密板及 HDI 设计；以 Cadence Allegro 为主力设计平台，建有完整的设计规范与评审流程。 ★多元化的PCB业务方向：不限于高速数字板、电源板、射频板、高层数高密板 / HDI等等 ————————— ●岗位职责 1.入职即做（导师带教下独立承担） -"
         },
         {
           "url_path": "/jobs/detail/462503",
           "page_title": "27届校招-算法工程师(西安)(J12268)_诺瓦星云校招_牛客网",
-          "text_preview": "27届校招-算法工程师(西安)(J12268)_诺瓦星云校招_牛客网 logo 首页 题库 公司真题 专项练习 面试题库 在线编程 面试 面试经验 AI 模拟面试 简历 求职 学习 基础学习课 实战项目课 求职辅导课 专栏&文章 竞赛 搜索 我要招人 发布职位 发布职位、邀约牛人 更多企业解决方案 AI面试、笔试、校招、雇品 HR免费试用AI面试 最新面试提效必备 登录 / 注册 校招 职位详情页 27届校招-算法工程师(西安)(J12268) 薪资面议 算法工程师 西安 本科 2027届 收藏 已结束 诺瓦星云 刚刚在线 西安诺瓦星云科技股份有限公司·HR 反馈率：74% | 反馈时长：5天 毕业要求：2027届 投递时间：2026年8月21日-2029年8月21日 岗位职责 ★核心定位 诺瓦星云 · 中央研究院 & 算法工程师——算法是诺瓦及全球LED显示控制与视频处理产业链的核心护城河，更是行业竞争的关键壁垒。 诺瓦司算法基因深厚，自2008年创立之初便组建算法研究团队。中央研究院汇聚算法工程师，由行业顶尖专家领衔，硕博人才云集，打通了从算法预研到工程落地的完整闭环。 ★多元化的研究方向：算法研究贯穿视频编解码、图像/视频处理、画质增强、显示驱动控制、LED逐点光学校正、光学检测全流程，并前瞻布局AI交互、沉浸式显示等前沿方向。 ————————— ●工作职责： 1.算法预研"
+          "text_preview": "27届校招-算法工程师(西安)(J12268)_诺瓦星云校招_牛客网 logo 首页 题库 公司真题 专项练习 面试题库 在线编程 面试 面试经验 AI 模拟面试 简历 求职 学习 基础学习课 实战项目课 求职辅导课 专栏&文章 竞赛 搜索 我要招人 发布职位 发布职位、邀约牛人 更多企业解决方案 AI面试、笔试、校招、雇品 HR免费试用AI面试 最新面试提效必备 登录 / 注册 校招 职位详情页 27届校招-算法工程师(西安)(J12268) 薪资面议 算法工程师 西安 本科 2027届 收藏 已结束 诺瓦星云 2分钟前在线 西安诺瓦星云科技股份有限公司·HR 反馈率：74% | 反馈时长：5天 毕业要求：2027届 投递时间：2026年8月21日-2029年8月21日 岗位职责 ★核心定位 诺瓦星云 · 中央研究院 & 算法工程师——算法是诺瓦及全球LED显示控制与视频处理产业链的核心护城河，更是行业竞争的关键壁垒。 诺瓦司算法基因深厚，自2008年创立之初便组建算法研究团队。中央研究院汇聚算法工程师，由行业顶尖专家领衔，硕博人才云集，打通了从算法预研到工程落地的完整闭环。 ★多元化的研究方向：算法研究贯穿视频编解码、图像/视频处理、画质增强、显示驱动控制、LED逐点光学校正、光学检测全流程，并前瞻布局AI交互、沉浸式显示等前沿方向。 ————————— ●工作职责： 1.算法"
         },
         {
           "url_path": "/jobs/detail/462504",
           "page_title": "27届校招-大模型算法工程师(西安)(J12269)_诺瓦星云校招_牛客网",
-          "text_preview": "27届校招-大模型算法工程师(西安)(J12269)_诺瓦星云校招_牛客网 logo 首页 题库 公司真题 专项练习 面试题库 在线编程 面试 面试经验 AI 模拟面试 简历 求职 学习 基础学习课 实战项目课 求职辅导课 专栏&文章 竞赛 搜索 我要招人 发布职位 发布职位、邀约牛人 更多企业解决方案 AI面试、笔试、校招、雇品 HR免费试用AI面试 最新面试提效必备 登录 / 注册 校招 职位详情页 27届校招-大模型算法工程师(西安)(J12269) 薪资面议 算法工程师 西安 本科 2027届 收藏 已结束 诺瓦星云 刚刚在线 西安诺瓦星云科技股份有限公司·HR 反馈率：74% | 反馈时长：5天 毕业要求：2027届 投递时间：2026年8月21日-2029年8月21日 岗位职责 ★核心定位： 诺瓦星云 · 中央研究院 & 算法工程师——算法是诺瓦乃至全球LED显示控制与视频处理产业链的核心护城河，更是行业竞争的关键壁垒。 诺瓦算法基因深厚，自2008年创立之初便组建算法研究团队。中央研究院汇聚算法工程师，由行业顶尖专家领衔，硕博人才云集，打通了从算法预研到工程落地的完整闭环。 ★前沿技术方向：该岗位聚焦产业链/工业场景进行探索和落地大模型路线，包含：多模态模型、VLA、VLM、强化学习（RL）、AI 感知交互、行业大模型等方向。并且算法成果直接跑在产线、检测装备、视频控"
+          "text_preview": "27届校招-大模型算法工程师(西安)(J12269)_诺瓦星云校招_牛客网 logo 首页 题库 公司真题 专项练习 面试题库 在线编程 面试 面试经验 AI 模拟面试 简历 求职 学习 基础学习课 实战项目课 求职辅导课 专栏&文章 竞赛 搜索 我要招人 发布职位 发布职位、邀约牛人 更多企业解决方案 AI面试、笔试、校招、雇品 HR免费试用AI面试 最新面试提效必备 登录 / 注册 校招 职位详情页 27届校招-大模型算法工程师(西安)(J12269) 薪资面议 算法工程师 西安 本科 2027届 收藏 已结束 诺瓦星云 2分钟前在线 西安诺瓦星云科技股份有限公司·HR 反馈率：74% | 反馈时长：5天 毕业要求：2027届 投递时间：2026年8月21日-2029年8月21日 岗位职责 ★核心定位： 诺瓦星云 · 中央研究院 & 算法工程师——算法是诺瓦乃至全球LED显示控制与视频处理产业链的核心护城河，更是行业竞争的关键壁垒。 诺瓦算法基因深厚，自2008年创立之初便组建算法研究团队。中央研究院汇聚算法工程师，由行业顶尖专家领衔，硕博人才云集，打通了从算法预研到工程落地的完整闭环。 ★前沿技术方向：该岗位聚焦产业链/工业场景进行探索和落地大模型路线，包含：多模态模型、VLA、VLM、强化学习（RL）、AI 感知交互、行业大模型等方向。并且算法成果直接跑在产线、检测装备、视"
         },
         {
           "url_path": "/jobs/detail/467982",
@@ -3204,10 +3124,10 @@
       "browser_rendered_body_chars": 0,
       "browser_rendered_links": 0,
       "browser_render_samples": [],
-      "role_records": 44,
+      "role_records": 47,
       "public_list_leads": 0,
       "public_card_leads": 0,
-      "direct_detail_role_records": 44,
+      "direct_detail_role_records": 47,
       "announcement_records": 8,
       "portal_entries": 0,
       "sample_title": "应届生求职网站_最新更新校园招聘/实习机会/内推资讯_牛客网",
@@ -3300,7 +3220,7 @@
         "embedded_json"
       ],
       "source_status": "ok",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -3312,7 +3232,7 @@
       "pending_review": 1,
       "pages_attempted": 8,
       "pages_failed": 0,
-      "html_bytes": 441133,
+      "html_bytes": 437125,
       "links_seen": 28,
       "listing_url_candidates": 0,
       "listing_urls_visited": 0,
@@ -3386,7 +3306,7 @@
         "embedded_json"
       ],
       "source_status": "announcement_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -3398,8 +3318,8 @@
       "pending_review": 99,
       "pages_attempted": 50,
       "pages_failed": 0,
-      "html_bytes": 5938010,
-      "links_seen": 6413,
+      "html_bytes": 5963583,
+      "links_seen": 6414,
       "listing_url_candidates": 0,
       "listing_urls_visited": 0,
       "listing_pool_size": 0,
@@ -3553,7 +3473,7 @@
         "embedded_json"
       ],
       "source_status": "ok",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -3623,7 +3543,7 @@
         "embedded_json"
       ],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -3685,7 +3605,7 @@
       "last_error": "",
       "parser_modes": [],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -3747,7 +3667,7 @@
       "last_error": "",
       "parser_modes": [],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     },
     {
@@ -3811,17 +3731,17 @@
         "embedded_json"
       ],
       "source_status": "entry_only",
-      "last_run_at": "2026-12-28T22:58:18+00:00",
+      "last_run_at": "2026-12-30T19:53:49+00:00",
       "run_scope": "all_enabled_sources"
     }
   ],
   "policy": "Public official pages only; no login/CAPTCHA/private API/anti-bot bypass.",
   "granularity": "Only high-confidence concrete role records are active; program/announcement/navigation pages remain pending_review.",
-  "published_total_jobs": 12835,
-  "published_priority_candidates": 14,
-  "published_pending_review": 12821,
-  "records_added_this_run": 0,
-  "records_updated_this_run": 1,
+  "published_total_jobs": 12851,
+  "published_priority_candidates": 15,
+  "published_pending_review": 12836,
+  "records_added_this_run": 47,
+  "records_updated_this_run": 274,
   "quality_gate_version": "2.3",
   "source_quality_filters": {
     "aggregator_non_detail_or_non_role_records_removed": 0,
@@ -3865,6 +3785,6 @@
     "title_prefix_before": 0,
     "title_prefix_remaining": 0
   },
-  "quality_checked_at": "2026-12-30T11:10:38+00:00",
+  "quality_checked_at": "2026-12-30T20:20:08+00:00",
   "review_bucket_note": "可优先核验仅表示岗位详情链接近期可访问、职位名和2027届证据满足规则；不代表雇主确认仍在招聘。"
 }
